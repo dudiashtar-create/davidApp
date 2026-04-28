@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(npm install *)",
+      "Bash(python -m pip install -r requirements.txt -q)",
+      "Bash(where python3 *)",
+      "Bash(where python *)",
+      "Bash(where py *)",
+      "Bash(python3 -m pip install -r requirements.txt)",
+      "Bash(python3 -c \"print\\('ok'\\)\")",
+      "Read(//c/Users/H_DASHTA/AppData/Local/Programs/Python/**)",
+      "Bash(ls \"/c/Python*\")",
+      "Read(//c/Program Files/**)",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" --version)",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" -m pip install -r requirements.txt)",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" -m pip install fastapi uvicorn yfinance pandas)",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" -m uvicorn main:app --port 8000)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:8000/api/indices)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(x['name'], x.get\\('ytd_pct'\\)\\) for x in d[:3]]\")",
+      "Bash(curl -s \"http://localhost:8000/api/indices\")",
+      "Bash(C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe -c ' *)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 8352 /F)",
+      "Bash(echo \"started PID $!\")",
+      "Bash(cmd.exe /c \"taskkill /PID 8352 /F\")",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" -c \"import sys,json; [print\\(f\\\\\"{x['name']}: {x.get\\('ytd_pct'\\)}%\\\\\"\\) for x in json.load\\(sys.stdin\\)]\")",
+      "Bash(curl -s http://localhost:8000/)",
+      "Bash(curl -s --max-time 60 http://localhost:8000/api/indices)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s --max-time 60 \"http://localhost:8000/api/indices?mode=daily\")",
+      "Bash(\"C:/Users/H_DASHTA/AppData/Local/Programs/Python/Python314/python.exe\" -c \"import sys,json; [print\\(f\\\\\"{x['name']}: {x.get\\('change_pct'\\)}%\\\\\"\\) for x in json.load\\(sys.stdin\\)]\")",
+      "Bash(curl -s --max-time 60 \"http://localhost:8000/api/indices?mode=since_may1\")",
+      "Bash(awk '{print $5}')",
+      "Bash(xargs -I{} cmd.exe /c \"taskkill /PID {} /F\")",
+      "PowerShell(Get-WindowsOptionalFeature -Online -FeatureName IIS-WebServer)"
+    ]
+  }
+}
